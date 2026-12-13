@@ -191,6 +191,7 @@ a:focus-visible, button:focus-visible {
   align-items: center;
 }
 .identity { gap: 24px; }
+.identity h1, .identity h1 span { transition: color var(--transition); }
 .identity h1 {
   margin: 0;
   padding: 6px 0 0;
