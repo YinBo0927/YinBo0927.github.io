@@ -8,8 +8,6 @@ redirect_from:
   - /about.html
 ---
 
-<link rel="stylesheet" href="/assets/css/news-carousel.css">
-
 {% if site.google_scholar_stats_use_cdn %}
 {% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
 {% else %}
@@ -17,55 +15,77 @@ redirect_from:
 {% endif %}
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
-<span class='anchor' id='about-me'></span>
+<section class="intro" id="about-me" aria-label="About me" markdown="1">
+<div class="portrait">{% include author-profile.html part="portrait" %}</div>
+<div class="identity">
+  <h1>{{ site.author.name }}</h1>
+  <span class="location"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> {{ site.author.location }}</span>
+</div>
 
-I am currently pursuing a Master of Science in Computer Engineering at the National University of Singapore (NUS). I obtained my undergraduate degree in Artificial Intelligence from the South China University of Technology (SCUT). I am also a research intern at the [NUS LV Lab](https://www.lv-lab.org/nus/index.html), supervised by Prof. [Shuicheng Yan](https://yanshuicheng.info/), and work closely with Dr. [Xiaobin Hu](https://huuxiaobin.github.io/).
+<div class="bio" markdown="1">
 
-Research Interests: <strong>Efficient AI, Diffusion Model, MLLM, World Model</strong>.
+I’m a master’s student in Computer Engineering at the **National University of Singapore** (NUS) and a research intern at the [NUS LV Lab](https://www.lv-lab.org/nus/index.html), supervised by Prof. [Shuicheng Yan](https://yanshuicheng.info/). I work closely with Dr. [Xiaobin Hu](https://huuxiaobin.github.io/).
+
+I earned my bachelor’s degree in Artificial Intelligence from the South China University of Technology (SCUT).
+
+</div>
+<ul class="interests" aria-label="Research interests">
+  <li>Efficient AI</li><li>Diffusion Models</li><li>MLLM</li><li>World Models</li>
+</ul>
+<div class="contacts" aria-label="Contact and profiles">
+  <a href="mailto:{{ site.author.email }}"><i class="fas fa-envelope" aria-hidden="true"></i>Email</a>
+  <a href="{{ site.author.googlescholar }}"><i class="fas fa-graduation-cap" aria-hidden="true"></i>Google Scholar</a>
+  <a href="https://github.com/{{ site.author.github }}"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a>
+  <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}" aria-label="LinkedIn" title="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+  <a href="{{ site.author.orcid }}" aria-label="ORCID" title="ORCID"><i class="ai ai-orcid" aria-hidden="true"></i></a>
+  <a href="https://instagram.com/{{ site.author.instagram }}" aria-label="Instagram" title="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+</div>
+</section>
 
 <div class="opportunities-note">
-  <span class="opportunities-label">Open to opportunities</span>
-  <p>I am seeking <strong>Fall 2027 PhD positions</strong> and am open to <strong>industry opportunities</strong> and research collaborations.</p>
-  <a href="mailto:yb0927@outlook.com">Contact me <span aria-hidden="true">↗</span></a>
+  <p>I’m looking for <strong>Fall 2027 PhD positions</strong> and open to industry opportunities and research collaborations.</p>
+  <a href="mailto:yb0927@outlook.com">Get in touch <span aria-hidden="true">↗</span></a>
 </div>
 
 <!-- I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>). -->
 
 
-# 🔥 News
-
 <section class="news-panel" aria-label="News">
+  <div class="section-heading">
+    <h2 id="-news">News</h2>
+    <button class="news-toggle" type="button" aria-expanded="false" aria-controls="earlier-news" hidden><span>Earlier updates</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button>
+  </div>
   <ol class="news-list">
-    <li class="news-item"><time class="news-date" datetime="2026-08">2026.08</time><span class="news-copy"><strong>RePro</strong> was accepted by <strong>EMNLP 2026 Findings</strong>.</span></li>
-    <li class="news-item"><time class="news-date" datetime="2026-06">2026.06</time><span class="news-copy"><strong>SPOT-E</strong> was accepted by <strong>ECCV 2026</strong>.</span></li>
-    <li class="news-item"><time class="news-date" datetime="2026-05">2026.05</time><span class="news-copy">Three papers, <strong>FeRA</strong>, <strong>L2-VMAS</strong>, and <strong>VPD-100K</strong>, were accepted by <strong>ICML 2026</strong>.</span></li>
+    <li class="news-item"><time class="news-date" datetime="2026-08">Aug 2026</time><span class="news-copy"><strong>RePro</strong> was accepted by <strong>EMNLP 2026 Findings</strong>.</span></li>
+    <li class="news-item"><time class="news-date" datetime="2026-06">Jun 2026</time><span class="news-copy"><strong>SPOT-E</strong> was accepted by <strong>ECCV 2026</strong>.</span></li>
+    <li class="news-item"><time class="news-date" datetime="2026-05">May 2026</time><span class="news-copy">Three papers, <strong>FeRA</strong>, <strong>L2-VMAS</strong>, and <strong>VPD-100K</strong>, were accepted by <strong>ICML 2026</strong>.</span></li>
   </ol>
   <div class="news-archive" id="earlier-news">
     <div class="news-archive-inner">
       <ol class="news-list">
-        <li class="news-item"><time class="news-date" datetime="2025-11">2025.11</time><span class="news-copy">I submitted 1 paper to CVPR 2026.</span></li>
-        <li class="news-item"><time class="news-date" datetime="2025-09">2025.09</time><span class="news-copy">I submitted 2 papers to ICLR 2026.</span></li>
-        <li class="news-item"><time class="news-date" datetime="2025-08">2025.08</time><span class="news-copy">I join the LV Lab as a research intern, supervised by Prof. <a href="https://yanshuicheng.info/">Shuicheng Yan</a>.</span></li>
-        <li class="news-item"><time class="news-date" datetime="2024-10">2024.10</time><span class="news-copy">I got the No.1 in the Happy Frisbee activity in NUSRI-CQ!</span></li>
-        <li class="news-item"><time class="news-date" datetime="2024-09">2024.09</time><span class="news-copy">I was selected for my favorite FYP project--<em>Learnable Activation Networks for Vision</em>.</span></li>
-        <li class="news-item"><time class="news-date" datetime="2024-07">2024.07</time><span class="news-copy">I get the 3+1+1 programme offer from the NUSRI-CQ.</span></li>
-        <li class="news-item"><time class="news-date" datetime="2024-03">2024.03</time><span class="news-copy">I get the trainee offer from the HSBC Technology China.</span></li>
-        <li class="news-item"><time class="news-date" datetime="2024-01">2024.01</time><span class="news-copy">I get the excellent group as leader in the winter exchange program in National University of Singapore.</span></li>
-        <li class="news-item"><time class="news-date" datetime="2023-12">2023.12</time><span class="news-copy">I get the intern offer from the TGAILab, supervised by Prof. <a href="https://www.westlake.edu.cn/faculty/yaochu-jin.html">Yaochu Jin</a>.</span></li>
+        <li class="news-item"><time class="news-date" datetime="2025-11">Nov 2025</time><span class="news-copy">I submitted 1 paper to CVPR 2026.</span></li>
+        <li class="news-item"><time class="news-date" datetime="2025-09">Sep 2025</time><span class="news-copy">I submitted 2 papers to ICLR 2026.</span></li>
+        <li class="news-item"><time class="news-date" datetime="2025-08">Aug 2025</time><span class="news-copy">I join the LV Lab as a research intern, supervised by Prof. <a href="https://yanshuicheng.info/">Shuicheng Yan</a>.</span></li>
+        <li class="news-item"><time class="news-date" datetime="2024-10">Oct 2024</time><span class="news-copy">I got the No.1 in the Happy Frisbee activity in NUSRI-CQ!</span></li>
+        <li class="news-item"><time class="news-date" datetime="2024-09">Sep 2024</time><span class="news-copy">I was selected for my favorite FYP project--<em>Learnable Activation Networks for Vision</em>.</span></li>
+        <li class="news-item"><time class="news-date" datetime="2024-07">Jul 2024</time><span class="news-copy">I get the 3+1+1 programme offer from the NUSRI-CQ.</span></li>
+        <li class="news-item"><time class="news-date" datetime="2024-03">Mar 2024</time><span class="news-copy">I get the trainee offer from the HSBC Technology China.</span></li>
+        <li class="news-item"><time class="news-date" datetime="2024-01">Jan 2024</time><span class="news-copy">I get the excellent group as leader in the winter exchange program in National University of Singapore.</span></li>
+        <li class="news-item"><time class="news-date" datetime="2023-12">Dec 2023</time><span class="news-copy">I get the intern offer from the TGAILab, supervised by Prof. <a href="https://www.westlake.edu.cn/faculty/yaochu-jin.html">Yaochu Jin</a>.</span></li>
       </ol>
     </div>
   </div>
-  <button class="news-toggle" type="button" aria-expanded="false" aria-controls="earlier-news" hidden><span>Earlier updates</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button>
 </section>
 
 
-# 📝 Publications 
-
+<div class="section-heading">
+<h2 id="-publications">Publications</h2>
 <div class="publication-filters" role="group" aria-label="Filter publications">
-  <button type="button" class="publication-filter" data-filter="selected" aria-pressed="true">Selected Publications</button>
+  <button type="button" class="publication-filter" data-filter="selected" aria-pressed="true">Selected</button>
   <button type="button" class="publication-filter" data-filter="all" aria-pressed="false">All</button>
 </div>
-<span class="publication-status" role="status" aria-live="polite"></span>
+</div>
+<div class="publication-status" role="status" aria-live="polite"></div>
 <noscript><style>.publication-filters{display:none}.paper-box[hidden]{display:grid}</style></noscript>
 
 <!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2016</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
@@ -90,9 +110,10 @@ Research Interests: <strong>Efficient AI, Diffusion Model, MLLM, World Model</st
 
   </div>
   <div class='paper-box-image'>
-    <div>
-      <img src='images/spote_framework.png' alt="SPOT-E test-time visual spotlight framework" width="100%">
-    </div>
+    <a href="images/spote_framework.png" title="View full-size figure">
+      <img loading="lazy" src='images/spote_framework.png' alt="SPOT-E test-time visual spotlight framework" width="100%">
+      <i class="fas fa-expand" aria-hidden="true"></i>
+    </a>
   </div>
   <div class='paper-box-text' markdown="1">
 
@@ -117,9 +138,10 @@ We introduce SPOT-E, a plug-and-play test-time visual adaptation framework that 
 
   </div>
   <div class='paper-box-image'>
-    <div>
-      <img src='images/fera.svg' alt="FeRA: Frequency-Energy Constrained Routing for Effective Diffusion Adaptation Fine-Tuning" width="100%">
-    </div>
+    <a href="images/fera.svg" title="View full-size figure">
+      <img loading="lazy" src='images/fera.svg' alt="FeRA: Frequency-Energy Constrained Routing for Effective Diffusion Adaptation Fine-Tuning" width="100%">
+      <i class="fas fa-expand" aria-hidden="true"></i>
+    </a>
   </div>
   <div class='paper-box-text' markdown="1">
 
@@ -144,9 +166,10 @@ We present a novel fine-tuning approach for diffusion models, termed Frequency-E
 
   </div>
   <div class='paper-box-image'>
-    <div>
-      <img src='images/vpd_100k_framework.png' alt="VPD-100K frequency-enhanced detection framework" width="100%">
-    </div>
+    <a href="images/vpd_100k_framework.png" title="View full-size figure">
+      <img loading="lazy" src='images/vpd_100k_framework.png' alt="VPD-100K frequency-enhanced detection framework" width="100%">
+      <i class="fas fa-expand" aria-hidden="true"></i>
+    </a>
   </div>
   <div class='paper-box-text' markdown="1">
 
@@ -171,9 +194,10 @@ We present VPD-100K, a large-scale fine-grained visual privacy dataset with 100,
 
   </div>
   <div class='paper-box-image'>
-    <div>
-      <img src='images/l2_vmas_framework.png' alt="Dual Latent Memory for Visual Multi-agent System framework" width="100%">
-    </div>
+    <a href="images/l2_vmas_framework.png" title="View full-size figure">
+      <img loading="lazy" src='images/l2_vmas_framework.png' alt="Dual Latent Memory for Visual Multi-agent System framework" width="100%">
+      <i class="fas fa-expand" aria-hidden="true"></i>
+    </a>
   </div>
   <div class='paper-box-text' markdown="1">
 
@@ -198,9 +222,10 @@ We introduce L<sup>2</sup>-VMAS, a model-agnostic framework that enables visual 
 
   </div>
   <div class='paper-box-image'>
-    <div>
-      <img src='images/repro.png' alt="repro" width="100%">
-    </div>
+    <a href="images/repro.png" title="View full-size figure">
+      <img loading="lazy" src='images/repro.png' alt="repro" width="100%">
+      <i class="fas fa-expand" aria-hidden="true"></i>
+    </a>
   </div>
   <div class='paper-box-text' markdown="1">
 
@@ -225,9 +250,10 @@ We propose an instance-level auditing method that infers, from a model's behavio
 
   </div>
   <div class='paper-box-image'>
-    <div>
-      <img src='images/framemorrow_overview.png' alt="FrameMorrow prospective frame selection and training overview" width="100%">
-    </div>
+    <a href="images/framemorrow_overview.png" title="View full-size figure">
+      <img loading="lazy" src='images/framemorrow_overview.png' alt="FrameMorrow prospective frame selection and training overview" width="100%">
+      <i class="fas fa-expand" aria-hidden="true"></i>
+    </a>
   </div>
   <div class='paper-box-text' markdown="1">
 
@@ -252,9 +278,10 @@ FrameMorrow predicts compact prospective tokens to select historical frames acco
 
   </div>
   <div class='paper-box-image'>
-    <div>
-      <img src='images/vla_safety_framework.png' alt="Vision-Language-Action Safety landscape framework" width="100%">
-    </div>
+    <a href="images/vla_safety_framework.png" title="View full-size figure">
+      <img loading="lazy" src='images/vla_safety_framework.png' alt="Vision-Language-Action Safety landscape framework" width="100%">
+      <i class="fas fa-expand" aria-hidden="true"></i>
+    </a>
   </div>
   <div class='paper-box-text' markdown="1">
 
@@ -281,9 +308,10 @@ We survey VLA safety across threats, defenses, evaluation, and deployment, highl
 
   </div>
   <div class='paper-box-image'>
-    <div>
-      <img src='images/mambaadv2_framework.png' alt="MambaADv2 architecture framework" width="100%">
-    </div>
+    <a href="images/mambaadv2_framework.png" title="View full-size figure">
+      <img loading="lazy" src='images/mambaadv2_framework.png' alt="MambaADv2 architecture framework" width="100%">
+      <i class="fas fa-expand" aria-hidden="true"></i>
+    </a>
   </div>
   <div class='paper-box-text' markdown="1">
 
@@ -308,9 +336,10 @@ We introduce MambaADv2, a multi-class unsupervised anomaly detection framework t
 
   </div>
   <div class='paper-box-image'>
-    <div>
-      <img src='images/fate_framework.png' alt="FATE on-policy self-evolution framework" width="100%">
-    </div>
+    <a href="images/fate_framework.png" title="View full-size figure">
+      <img loading="lazy" src='images/fate_framework.png' alt="FATE on-policy self-evolution framework" width="100%">
+      <i class="fas fa-expand" aria-hidden="true"></i>
+    </a>
   </div>
   <div class='paper-box-text' markdown="1">
 
@@ -335,9 +364,10 @@ We introduce FATE, an on-policy self-evolving framework that converts verifier-s
 
   </div>
   <div class='paper-box-image'>
-    <div>
-      <img src='images/nora.svg' alt="Don't Forget the Nonlinearity" width="100%">
-    </div>
+    <a href="images/nora.svg" title="View full-size figure">
+      <img loading="lazy" src='images/nora.svg' alt="Don't Forget the Nonlinearity" width="100%">
+      <i class="fas fa-expand" aria-hidden="true"></i>
+    </a>
   </div>
   <div class='paper-box-text' markdown="1">
 
@@ -362,9 +392,10 @@ We propose a novel and effective fine-tuning paradigm that introduces learnable 
 
   </div>
   <div class='paper-box-image'>
-    <div>
-      <img src='images/lacadm.png' alt="lacadm" width="100%">
-    </div>
+    <a href="images/lacadm.png" title="View full-size figure">
+      <img loading="lazy" src='images/lacadm.png' alt="lacadm" width="100%">
+      <i class="fas fa-expand" aria-hidden="true"></i>
+    </a>
   </div>
   <div class='paper-box-text' markdown="1">
 
@@ -425,7 +456,7 @@ Zhan Zhenrong, **Yin Bo**, Liu Ziyun, Liu Yingying, Chen Boyang, He Yu, Chen Qiy
 </div> -->
 
 
-<h1 id="-educations">📖 Education</h1>
+<h2 id="-educations">Education</h2>
 
 <div class="experience-list" role="list" aria-label="Education">
   <div class="experience-item" role="listitem">
@@ -455,7 +486,7 @@ Zhan Zhenrong, **Yin Bo**, Liu Ziyun, Liu Yingying, Chen Boyang, He Yu, Chen Qiy
 </div>
 
 
-# 💻 Internships
+<h2 id="-internships">Internships</h2>
 
 <div class="experience-list" role="list" aria-label="Internships">
   <div class="experience-item" role="listitem">
@@ -493,7 +524,7 @@ Zhan Zhenrong, **Yin Bo**, Liu Ziyun, Liu Yingying, Chen Boyang, He Yu, Chen Qiy
 </div>
 
 
-# 📌 Honors
+<h2 id="-honors">Honors</h2>
 
 - *2024.09* Xiao Noodles Third-class Scholarship
 - *2024.09* SCUT Academic Scholarship
@@ -520,7 +551,7 @@ Zhan Zhenrong, **Yin Bo**, Liu Ziyun, Liu Yingying, Chen Boyang, He Yu, Chen Qiy
 </div> -->
 
 
-<h1 id="academic-service">🎓 Academic Service</h1>
+<h2 id="academic-service">Academic Service</h2>
 
 <div class="service-panel">
   <div class="service-row">
@@ -537,3 +568,8 @@ Zhan Zhenrong, **Yin Bo**, Liu Ziyun, Liu Yingying, Chen Boyang, He Yu, Chen Qiy
     </ul>
   </div>
 </div>
+
+<footer class="page-end">
+  {% include author-profile.html part="map" %}
+  <a href="#about-me" target="_self">Back to top <span aria-hidden="true">↑</span></a>
+</footer>

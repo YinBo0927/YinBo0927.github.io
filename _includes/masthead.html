@@ -1,22 +1,21 @@
-<div class="masthead">
-  <div class="masthead__inner-wrap">
-    <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav">
-        <button><div class="navicon"></div></button>
-        <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item"><a href="#about-me">Homepage</a></li>
-          {% for link in site.data.navigation.main %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
-          {% endfor %}
-        </ul>
-        <ul class="hidden-links hidden"></ul>
-      </nav>
-      <div class="masthead__actions">
-        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch theme">
-          <i class="fas fa-fw fa-adjust" aria-hidden="true"></i>
-        </button>
+<header class="masthead">
+  <div class="topbar">
+    <a class="monogram" href="/#about-me" target="_self" aria-label="Yin Bo home">YB<span>.</span></a>
+    <nav class="sections" aria-label="Main">
+      <button class="sections-toggle" type="button" aria-label="Menu" aria-controls="section-links" aria-expanded="false">
+        <i class="fas fa-bars" aria-hidden="true"></i>
+      </button>
+      <div id="section-links">
+        {% for link in site.data.navigation.main %}
+          <a href="{{ link.url }}" target="_self">{{ link.title }}</a>
+        {% endfor %}
       </div>
-
-    </div>
+    </nav>
+    <button id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch theme">
+      <svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+        <path class="moon" d="M20.9 13.3A9 9 0 0 1 10.7 3.1a9 9 0 1 0 10.2 10.2Z"/>
+        <path class="sun" d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4L19 5"/>
+      </svg>
+    </button>
   </div>
-</div>
+</header>

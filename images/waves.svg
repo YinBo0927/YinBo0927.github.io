@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 445" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="fade">
+      <stop stop-color="#8372f4" stop-opacity=".34"/>
+      <stop offset=".33" stop-color="#7464e9" stop-opacity="0"/>
+      <stop offset=".78" stop-color="#6683f0" stop-opacity="0"/>
+      <stop offset="1" stop-color="#7f8beb" stop-opacity=".28"/>
+    </linearGradient>
+    <path id="curve" d="M-50 110 C95 95 120 364 300 275 S541 12 800 108 S1100 315 1270 175 S1400 30 1510 65" stroke="url(#fade)" stroke-width=".9"/>
+    <g id="ribbon">
+      <use href="#curve"/>
+      <use href="#curve" transform="rotate(-.7 250 240) translate(0 6)"/>
+      <use href="#curve" transform="rotate(-1.4 250 240) translate(0 12)"/>
+      <use href="#curve" transform="rotate(-2.1 250 240) translate(0 18)"/>
+      <use href="#curve" transform="rotate(-2.8 250 240) translate(0 24)"/>
+      <use href="#curve" transform="rotate(-3.5 250 240) translate(0 30)"/>
+    </g>
+  </defs>
+  <use href="#ribbon"/>
+  <use href="#ribbon" transform="rotate(-4.2 250 240) translate(0 36)"/>
+  <use href="#ribbon" transform="rotate(-8.4 250 240) translate(0 72)"/>
+  <use href="#ribbon" transform="rotate(-12.6 250 240) translate(0 108)"/>
+</svg>

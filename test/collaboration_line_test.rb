@@ -1,7 +1,7 @@
 require "minitest/autorun"
 
 class CollaborationLineTest < Minitest::Test
-  RESEARCH_INTERESTS = "Efficient AI, Diffusion Model, MLLM, World Model"
+  RESEARCH_INTERESTS = ["Efficient AI", "Diffusion Models", "MLLM", "World Models"].freeze
 
   def test_homepage_lists_availability_and_contact
     homepage = File.read("_pages/about.md")
@@ -17,7 +17,8 @@ class CollaborationLineTest < Minitest::Test
   def test_homepage_lists_current_research_interests
     homepage = File.read("_pages/about.md")
 
-    assert_includes homepage, "Research Interests: <strong>#{RESEARCH_INTERESTS}</strong>."
+    interests = homepage[/<ul class="interests".*?<\/ul>/m]
+    assert_equal RESEARCH_INTERESTS, interests.scan(/<li>(.*?)<\/li>/).flatten
     refute_includes homepage, "PEFT, AIGC, MLLM"
   end
 

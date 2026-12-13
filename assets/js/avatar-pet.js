@@ -182,7 +182,6 @@
   });
 
   button.disabled = false;
-  pet.classList.add('is-ready', 'is-engaged');
-  trayTimer = setTimeout(() => pet.classList.remove('is-engaged'), 6000);
+  pet.classList.add('is-ready');
   scheduleSleep();
 })();
