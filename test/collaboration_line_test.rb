@@ -22,10 +22,11 @@ class CollaborationLineTest < Minitest::Test
     refute_includes homepage, "PEFT, AIGC, MLLM"
   end
 
-  def test_homepage_lists_lv_lab_internship
+  def test_homepage_lists_lv_lab_roles
     homepage = File.read("_pages/about.md")
 
-    assert_includes homepage, "[NUS LV Lab](https://www.lv-lab.org/nus/index.html)"
+    assert_includes homepage, "Research Intern → Research Assistant"
+    assert_includes homepage, "**Research Assistant** at the [NUS LV Lab](https://www.lv-lab.org/nus/index.html)"
     assert_includes homepage, "Prof. [Shuicheng Yan](https://yanshuicheng.info/)"
   end
 end

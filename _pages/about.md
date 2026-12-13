@@ -18,15 +18,15 @@ redirect_from:
 <section class="intro" id="about-me" aria-label="About me" markdown="1">
 <div class="portrait">{% include author-profile.html part="portrait" %}</div>
 <div class="identity">
-  <h1>{{ site.author.name }}</h1>
+  <h1>{{ site.author.name }}<span lang="zh-Hans">({{ site.author.name_zh }})</span></h1>
   <span class="location"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> {{ site.author.location }}</span>
 </div>
 
 <div class="bio" markdown="1">
 
-I’m a master’s student in Computer Engineering at the **National University of Singapore** (NUS) and a research intern at the [NUS LV Lab](https://www.lv-lab.org/nus/index.html), supervised by Prof. [Shuicheng Yan](https://yanshuicheng.info/). I work closely with Dr. [Xiaobin Hu](https://huuxiaobin.github.io/).
+I’m a **Research Assistant** at the [NUS LV Lab](https://www.lv-lab.org/nus/index.html), where I’m supervised by Prof. [Shuicheng Yan](https://yanshuicheng.info/) and work closely with Dr. [Xiaobin Hu](https://huuxiaobin.github.io/).
 
-I earned my bachelor’s degree in Artificial Intelligence from the South China University of Technology (SCUT).
+I’m pursuing a master’s degree in Computer Engineering at the **National University of Singapore** (NUS). I earned my bachelor’s degree in Artificial Intelligence from the South China University of Technology (SCUT).
 
 </div>
 <ul class="interests" aria-label="Research interests">
@@ -65,7 +65,7 @@ I earned my bachelor’s degree in Artificial Intelligence from the South China 
       <ol class="news-list">
         <li class="news-item"><time class="news-date" datetime="2025-11">Nov 2025</time><span class="news-copy">I submitted 1 paper to CVPR 2026.</span></li>
         <li class="news-item"><time class="news-date" datetime="2025-09">Sep 2025</time><span class="news-copy">I submitted 2 papers to ICLR 2026.</span></li>
-        <li class="news-item"><time class="news-date" datetime="2025-08">Aug 2025</time><span class="news-copy">I join the LV Lab as a research intern, supervised by Prof. <a href="https://yanshuicheng.info/">Shuicheng Yan</a>.</span></li>
+        <li class="news-item"><time class="news-date" datetime="2025-08">Aug 2025</time><span class="news-copy">I joined the LV Lab as a research intern, supervised by Prof. <a href="https://yanshuicheng.info/">Shuicheng Yan</a>.</span></li>
         <li class="news-item"><time class="news-date" datetime="2024-10">Oct 2024</time><span class="news-copy">I got the No.1 in the Happy Frisbee activity in NUSRI-CQ!</span></li>
         <li class="news-item"><time class="news-date" datetime="2024-09">Sep 2024</time><span class="news-copy">I was selected for my favorite FYP project--<em>Learnable Activation Networks for Vision</em>.</span></li>
         <li class="news-item"><time class="news-date" datetime="2024-07">Jul 2024</time><span class="news-copy">I get the 3+1+1 programme offer from the NUSRI-CQ.</span></li>
@@ -486,14 +486,14 @@ Zhan Zhenrong, **Yin Bo**, Liu Ziyun, Liu Yingying, Chen Boyang, He Yu, Chen Qiy
 </div>
 
 
-<h2 id="-internships">Internships</h2>
+<h2 id="-internships">Experience</h2>
 
-<div class="experience-list" role="list" aria-label="Internships">
+<div class="experience-list" role="list" aria-label="Experience">
   <div class="experience-item" role="listitem">
     <div class="experience-logo experience-logo-nus"><img src="images/nus_logo.jpg" alt=""></div>
     <div class="experience-details">
       <a class="experience-name" href="https://www.lv-lab.org/nus/index.html">NUS LV Lab</a>
-      <span>Research Intern · Singapore</span>
+      <span>Research Intern → Research Assistant · Singapore</span>
     </div>
     <span class="experience-date">Aug 2025 – <span class="experience-current">Present</span></span>
   </div>

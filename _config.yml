@@ -6,8 +6,8 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "Yin Bo"
-description              : "Master student majoring in computer engineering"
+title                    : "Bo Yin(尹博)"
+description              : "Research Assistant at NUS LV Lab and master’s student in Computer Engineering at the National University of Singapore."
 repository               : "YinBo0927/YinBo0927.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -21,7 +21,8 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 
 # Site Author
 author:
-  name             : "Yin Bo"
+  name             : "Bo Yin"
+  name_zh          : "尹博"
   avatar           : "images/photo.jpg"
   bio              : #"INFJ-T"
   location         : "Singapore"

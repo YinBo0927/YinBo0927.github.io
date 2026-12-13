@@ -197,6 +197,13 @@ a:focus-visible, button:focus-visible {
   border: 0;
   font: 570 clamp(54px, 5vw, 68px)/.98 var(--serif);
   letter-spacing: -.055em;
+  white-space: nowrap;
+}
+.identity h1 [lang="zh-Hans"] {
+  margin-left: .22em;
+  font: 500 .56em/1 "Songti SC", "Noto Serif CJK SC", serif;
+  letter-spacing: 0;
+  vertical-align: .08em;
 }
 .location {
   gap: 7px;
@@ -1087,7 +1094,7 @@ html[data-theme="dark"] .paper-box .badge-accepted{
     bottom: -7px;
   }
   .identity { flex-direction: column; gap: 5px; align-items: flex-start; }
-  .identity h1 { font-size: clamp(39px, 12vw, 52px); }
+  .identity h1 { font-size: clamp(34px, 10vw, 52px); }
   .location { font-size: 13px; }
   .intro > :nth-child(n+3) { grid-column: 1 / -1; }
   .interests { gap: 6px; }
