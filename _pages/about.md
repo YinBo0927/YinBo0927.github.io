@@ -557,6 +557,7 @@ Zhan Zhenrong, **Yin Bo**, Liu Ziyun, Liu Yingying, Chen Boyang, He Yu, Chen Qiy
   <div class="service-row">
     <div class="service-role"><i class="fas fa-clipboard-check" aria-hidden="true"></i> Conference Reviewer</div>
     <ul class="service-venues" role="list" aria-label="Conferences reviewed">
+      <li><strong>CVPR</strong><span>2027</span></li>
       <li><strong>ICLR</strong><span>2027</span></li>
       <li><strong>ACL</strong><span>2026</span></li>
     </ul>

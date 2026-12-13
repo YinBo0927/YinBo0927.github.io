@@ -86,13 +86,15 @@ a:focus-visible, button:focus-visible {
 }
 .topbar { height: 70px; }
 .topbar a { text-decoration: none; color: var(--text); }
-.topbar .monogram {
-  font: 650 33px/1 var(--serif);
-  letter-spacing: -.085em;
+.topbar .home-link {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
   margin-right: auto;
-  padding-top: 6px;
 }
-.monogram span { color: var(--primary); }
+.home-link img { display: block; transition: transform var(--transition); }
+.home-link:hover img { transform: rotate(-7deg); }
+[data-theme=dark] .home-link img { filter: brightness(1.28); }
 #section-links a {
   position: relative;
   font-size: 14px;
@@ -618,6 +620,8 @@ noscript + .paper-box { padding-top: 12px; }
 }
 
 @media (max-width: 480px){
+  .page__content .service-venues { column-gap: 8px; }
+  .service-venues li { gap: 5px; font-size: 13px; }
   .service-row{
     grid-template-columns: minmax(0, 1fr);
     gap: 4px;
