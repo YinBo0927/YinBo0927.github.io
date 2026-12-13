@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 445" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="wave-fade">
+      <stop stop-color="#8372f4" stop-opacity=".34"/>
+      <stop offset=".33" stop-color="#7464e9" stop-opacity="0"/>
+      <stop offset=".78" stop-color="#6683f0" stop-opacity="0"/>
+      <stop offset="1" stop-color="#7f8beb" stop-opacity=".28"/>
+    </linearGradient>
+    <g id="wave-curve" stroke="url(#wave-fade)" stroke-width=".9">
+      <path class="wave-still" d="M-50 110 C95 95 120 364 300 275 S541 12 800 108 S1100 315 1270 175 S1400 30 1510 65"/>
+      <!-- The two crests reach their peaks at different points in the cycle. -->
+      <path class="wave-flow" d="M-50 110 C95 95 120 364 300 275 S541 12 800 108 S1100 315 1270 175 S1400 30 1510 65">
+        <animate attributeName="d" dur="16s" repeatCount="indefinite" calcMode="spline"
+          keyTimes="0;.25;.5;.75;1"
+          keySplines=".42 0 .58 1;.42 0 .58 1;.42 0 .58 1;.42 0 .58 1"
+          values="
+            M-50 110 C95 95 120 364 300 275 S541 12 800 108 S1100 315 1270 175 S1400 30 1510 65;
+            M-50 50 C128 28 160 336 335 245 S541 35 800 132 S1110 352 1294 198 S1410 105 1510 132;
+            M-50 137 C143 80 170 285 326 211 S541 8 800 106 S1095 330 1240 204 S1390 152 1510 185;
+            M-50 182 C65 178 100 326 266 247 S541 22 800 82 S1080 252 1210 142 S1360 50 1510 117;
+            M-50 110 C95 95 120 364 300 275 S541 12 800 108 S1100 315 1270 175 S1400 30 1510 65"/>
+      </path>
+    </g>
+    <g id="wave-ribbon">
+      <use href="#wave-curve"/>
+      <use href="#wave-curve" transform="rotate(-.7 250 240) translate(0 6)"/>
+      <use href="#wave-curve" transform="rotate(-1.4 250 240) translate(0 12)"/>
+      <use href="#wave-curve" transform="rotate(-2.1 250 240) translate(0 18)"/>
+      <use href="#wave-curve" transform="rotate(-2.8 250 240) translate(0 24)"/>
+      <use href="#wave-curve" transform="rotate(-3.5 250 240) translate(0 30)"/>
+    </g>
+  </defs>
+  <use href="#wave-ribbon"/>
+  <use href="#wave-ribbon" transform="rotate(-4.2 250 240) translate(0 36)"/>
+  <use href="#wave-ribbon" transform="rotate(-8.4 250 240) translate(0 72)"/>
+  <use href="#wave-ribbon" transform="rotate(-12.6 250 240) translate(0 108)"/>
+</svg>

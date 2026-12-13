@@ -13,6 +13,9 @@ layout: compress
 
     {% include browser-upgrade.html %}
     {% include masthead.html %}
+    {% if page.permalink == '/' %}
+      <div class="profile-waves" aria-hidden="true">{% include waves.svg %}</div>
+    {% endif %}
 
     <div id="main" role="main"{% if page.permalink == '/' %} class="homepage"{% endif %}>
       {% unless page.permalink == '/' %}{% include sidebar.html %}{% endunless %}

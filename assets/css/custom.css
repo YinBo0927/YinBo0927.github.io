@@ -151,15 +151,27 @@ a:focus-visible, button:focus-visible {
 /* Profile */
 .homepage .page__content #about-me { margin: 0; }
 .homepage .page__content #about-me::before, .identity h1::before { display: none; }
-.homepage::before {
-  content: "";
+.profile-waves {
   position: absolute;
   inset: 70px 0 auto;
+  overflow: hidden;
   height: 410px;
-  background: url("/images/waves.svg") center top / max(100%, 1180px) 100% no-repeat,
+  background:
     radial-gradient(ellipse at 14% 39%, #8d80ff20, transparent 52%),
     radial-gradient(ellipse at 99% 12%, #73baff16, transparent 37%);
   pointer-events: none;
+}
+.profile-waves svg {
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max(100%, 1180px);
+  height: 100%;
+}
+.wave-flow { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .wave-flow { display: inline; }
+  .wave-still { display: none; }
 }
 .intro {
   position: relative;
@@ -1073,18 +1085,15 @@ html[data-theme="dark"] .paper-box .badge-accepted{
   .no-js #section-links { position: static; box-shadow: none; }
   .no-js .topbar button { display: none; }
   .intro { padding-top: 35px; column-gap: 5%; }
-  .homepage::before { top: 60px; }
+  .profile-waves { top: 60px; }
   .bio p { font-size: 15px; }
   .contacts { column-gap: 13px; }
   .contacts a:nth-child(3)::after { margin-left: 6px; }
 }
 @media (max-width: 767px) {
   :root { --measure: calc(100% - 40px); scroll-padding-top: 76px; }
-  .homepage::before {
-    height: 200px;
-    background-position: left top;
-    background-size: 750px 100%, 100% 100%, 100% 100%;
-  }
+  .profile-waves { height: 200px; }
+  .profile-waves svg { left: 0; width: 750px; transform: none; }
   .intro {
     grid-template-columns: 104px 1fr;
     gap: 18px 30px;
