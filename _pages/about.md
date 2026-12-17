@@ -56,6 +56,7 @@ I’m pursuing a master’s degree in Computer Engineering at the **National Uni
     <button class="news-toggle" type="button" aria-expanded="false" aria-controls="earlier-news" hidden><span>Earlier updates</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button>
   </div>
   <ol class="news-list">
+    <li class="news-item"><time class="news-date" datetime="2026-12">Dec 2026</time><span class="news-copy"><strong>QuantWM</strong> was accepted at <strong>ICLR 2027</strong>.</span></li>
     <li class="news-item"><time class="news-date" datetime="2026-08">Aug 2026</time><span class="news-copy"><strong>RePro</strong> was accepted by <strong>EMNLP 2026 Findings</strong>.</span></li>
     <li class="news-item"><time class="news-date" datetime="2026-06">Jun 2026</time><span class="news-copy"><strong>SPOT-E</strong> was accepted by <strong>ECCV 2026</strong>.</span></li>
     <li class="news-item"><time class="news-date" datetime="2026-05">May 2026</time><span class="news-copy">Three papers, <strong>FeRA</strong>, <strong>L2-VMAS</strong>, and <strong>VPD-100K</strong>, were accepted by <strong>ICML 2026</strong>.</span></li>
@@ -99,6 +100,34 @@ I’m pursuing a master’s degree in Computer Engineering at the **National Uni
 - Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
 </div>
 </div> -->
+
+<div class='paper-box' data-selected='true'>
+  <div class='paper-heading' markdown="1">
+
+<div class="badge badge-accepted">ICLR 2027</div>
+
+**QuantWM: Temporally Consistent 2-Bit KV Cache Quantization for Video World Models**
+{: .paper-title style="text-wrap: balance" }
+
+  </div>
+  <div class='paper-box-image'>
+    <a href="images/quantwm_framework.png" title="View full-size figure">
+      <img loading="lazy" src='images/quantwm_framework.png' alt="QuantWM compresses the KV cache into packed 2-bit residuals and reconstructs keys and values on demand for attention" width="100%">
+      <i class="fas fa-expand" aria-hidden="true"></i>
+    </a>
+  </div>
+  <div class='paper-box-text' markdown="1">
+
+Jiaqi Zhao, Xiaobin Hu, **Bo Yin**, Junpeng Jiang, Miao Zhang, Shuicheng Yan
+{: .paper-authors}
+
+<a class="paper-link" href="https://arxiv.org/abs/2609.26425"><i class="fas fa-file-alt" aria-hidden="true"></i> arXiv</a> <a class="paper-link" href="https://quantwm-project.github.io/QuantWM/"><i class="fas fa-globe" aria-hidden="true"></i> Project</a> <a class="paper-link" href="https://github.com/zjq0455/QuantWM"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+{: .paper-links}
+
+QuantWM reduces KV cache memory by up to 6.2× without retraining video world models. It corrects attention shifts caused by 2-bit quantization to reduce flicker across frames.
+
+  </div>
+</div>
 
 <div class='paper-box' data-selected='true'>
   <div class='paper-heading' markdown="1">
