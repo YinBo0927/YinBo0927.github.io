@@ -107,7 +107,7 @@ I’m pursuing a master’s degree in Computer Engineering at the **National Uni
 <div class="badge badge-accepted">ICLR 2027</div>
 
 **QuantWM: Temporally Consistent 2-Bit KV Cache Quantization for Video World Models**
-{: .paper-title style="text-wrap: balance" }
+{: .paper-title}
 
   </div>
   <div class='paper-box-image'>
