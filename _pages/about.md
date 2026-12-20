@@ -24,7 +24,7 @@ redirect_from:
 
 <div class="bio" markdown="1">
 
-I’m a **Research Assistant** at the [NUS LV Lab](https://www.lv-lab.org/nus/index.html), where I’m supervised by Prof. [Shuicheng Yan](https://yanshuicheng.info/) and work closely with Dr. [Xiaobin Hu](https://huuxiaobin.github.io/).
+I’m a **Research Assistant** at the [NUS LV Lab](https://www.lv-lab.org/nus/index.html), where I’m supervised by Prof. [Shuicheng Yan](https://www.lv-lab.org/nus/people.html) and work closely with Dr. [Xiaobin Hu](https://huuxiaobin.github.io/).
 
 I’m pursuing a master’s degree in Computer Engineering at the **National University of Singapore** (NUS). I earned my bachelor’s degree in Artificial Intelligence from the South China University of Technology (SCUT).
 

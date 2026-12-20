@@ -27,6 +27,6 @@ class CollaborationLineTest < Minitest::Test
 
     assert_includes homepage, "Research Intern → Research Assistant"
     assert_includes homepage, "**Research Assistant** at the [NUS LV Lab](https://www.lv-lab.org/nus/index.html)"
-    assert_includes homepage, "Prof. [Shuicheng Yan](https://yanshuicheng.info/)"
+    assert_includes homepage, "Prof. [Shuicheng Yan](https://www.lv-lab.org/nus/people.html)"
   end
 end
